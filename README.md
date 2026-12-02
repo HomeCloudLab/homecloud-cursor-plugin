@@ -6,7 +6,7 @@ One-click Remote MCP for the [Cursor Marketplace](https://cursor.com/marketplace
 
 - **URL:** `https://mcp.holab.abrdns.com/mcp/`
 - **Auth:** OAuth Authorization Code + PKCE (`CLIENT_ID=homecloud-mcp-public`) or Console JWT via `HC_ACCESS_TOKEN`
-- **Tools:** Tasks (full surface), Object Storage list tools, Message Queue reads, plus platform/containers tools your IAM allows
+- **Tools:** Tasks (19 consolidated tools), Object Storage & Queues reads, Platform services (17 tools across accounts, apps, domains/DNS, functions, diagrams, secrets metadata, usage/billing, mail metadata, IR), and Compute Containers (5 tools), governed by your IAM policy
 
 ## Install (Marketplace)
 
@@ -58,4 +58,4 @@ Other MCP directories (optional): submit the same public repo URL + Remote URL `
 ## Related
 
 - Console: https://console.holab.abrdns.com
-- Docs: HomeCloud CLI → MCP
+- Docs: [HomeCloud MCP documentation](https://docs.web.holab.abrdns.com/mcp/)
